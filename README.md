@@ -1,3 +1,23 @@
+> ### This application has been merged into PanPred
+>
+> This Shiny application is superseded by
+> **[PanPred](https://github.com/DaneshMoradigaravand/PanPred)**, which predicts
+> both antibiotic resistance and growth under sub-inhibitory concentrations from
+> the same genome, in one application with a graphical interface, a command line
+> and a macOS installer.
+>
+> PanPred ships 33 trained growth models — six antimicrobials at three
+> concentrations each, for growth yield and doubling time — so nothing has to be
+> trained before a prediction, and it takes a genome assembly directly rather
+> than a prepared resistome table.
+>
+> - **Use PanPred instead**: [github.com/DaneshMoradigaravand/PanPred](https://github.com/DaneshMoradigaravand/PanPred)
+> - **How the growth models work**: [docs/GROWTH.md](https://github.com/DaneshMoradigaravand/PanPred/blob/master/docs/GROWTH.md)
+> - **What was merged**: [Projects merged into PanPred](https://github.com/DaneshMoradigaravand/PanPred#projects-merged-into-panpred)
+>
+> This repository stays up for reference. The shinyapps.io deployment and the
+> Docker image below are no longer maintained.
+
 # Prediction of Bacterial Growth at Sub-inhibitory Antimicrobial Resistance Concentrations from Resistome with Machine Learning
 
 R Shiny application for machine learning prediction of bacterial growth under sub-inhibitory antimicrobial concentrations.  
